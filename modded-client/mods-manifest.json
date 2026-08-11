@@ -1,0 +1,20 @@
+{
+  "minecraft": "1.21.11",
+  "loader": "Fabric",
+  "sourceArchive": "modpack-source/server-mods-1.21.11-fabric.rar",
+  "mods": [
+    "LifeSteal_fabric_mod.jar",
+    "waystones-fabric-1.21.11-21.11.9.jar",
+    "balm-fabric-1.21.11-21.11.3.jar",
+    "cloth-config-21.11.153-fabric.jar",
+    "collective-1.21.11-8.13.jar",
+    "fabric-api-0.140.2+1.21.11.jar",
+    "nycto-1.21.11-b4.jar",
+    "elevatorid-fabric-1.21.11-1.15.0.jar",
+    "StorageDrawers-fabric-1.21.11-20.0.0.jar",
+    "strawberrylib-1.21.11-r4.jar",
+    "trade-cycling-fabric-1.21.11-1.0.20.jar",
+    "travelersbackpack-fabric-1.21.11-10.11.0.jar",
+    "treeharvester-1.21.11-9.3.jar"
+  ]
+}
